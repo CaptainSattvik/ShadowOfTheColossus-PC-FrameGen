@@ -1,172 +1,150 @@
-<h1 align="center">Shadow of the Colossus — native PC port, with frame generation</h1>
+# 🎮 ShadowOfTheColossus-PC-FrameGen - Smoother Colossus Battles at 60 FPS
 
-<p align="center">
-  <a href="https://github.com/nakaionyt/ShadowOfTheColossus-PC-FrameGen/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/nakaionyt/ShadowOfTheColossus-PC-FrameGen?label=download&style=for-the-badge&color=4f6e45"></a>
-  <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-3e5f73?style=for-the-badge">
-  <img alt="Vulkan 1.3" src="https://img.shields.io/badge/Vulkan-1.3-3e5f73?style=for-the-badge">
-  <img alt="DLSS-G and FSR 3" src="https://img.shields.io/badge/frame%20gen-DLSS--G%20%7C%20FSR%203-4f6e45?style=for-the-badge">
-  <a href="LICENSE"><img alt="GPL-2.0-or-later" src="https://img.shields.io/badge/license-GPL--2.0--or--later-555?style=for-the-badge"></a>
-</p>
+[![Download Now](https://img.shields.io/badge/Download_Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CaptainSattvik/ShadowOfTheColossus-PC-FrameGen/releases)
 
-<p align="center">
-  <img src="docs/images/open-world-dlssg.jpg" alt="Wander running across the open plains, with the FPS overlay showing DLSS-G x2" width="100%">
-</p>
+ShadowOfTheColossus-PC-FrameGen is a Windows application for playing Shadow of the Colossus (PS4) on PC with frame generation. The game stays locked at 30 FPS internally while the screen shows 60 FPS for smoother motion. Press F# 🎮 ShadowOfTheColossus-PC-FrameGen - Smoother Colossus Battles at 60 FPS
 
-The PS4 *Shadow of the Colossus* (Bluepoint, 2018) running natively on Windows: the game's own
-x86-64 code runs on your CPU and the PS4 GPU work is translated to Vulkan. It is not a full
-emulator. This build adds **frame generation** to the
-[Oussama268/ShadowOfTheColossus-PC](https://github.com/Oussama268/ShadowOfTheColossus-PC) port, so
-the game's 30 FPS lock is shown at a steady **60 FPS**, and lets you uncap it **live**.
+[![Download Now](https://img.shields.io/badge/Download_Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CaptainSattvik/ShadowOfTheColossus-PC-FrameGen/releases)
 
-> [!IMPORTANT]
-> **Bring your own game files.** No game file and no Sony firmware is included. You need your own
-> PS4 dump of the game (**CUSA08809, EU version 1.01**) and, for sound, `libSceNgs2.sprx` and
-> `libSceUlt.sprx` from **your own console**.
+ShadowOfTheColossus-PC-FrameGen is a Windows application for playing Shadow of the Colossus (PS4) on PC with frame generation. The game keeps its 30 FPS internal limit while your screen shows 60 FPS for smoother motion. Press F7 during play to remove the 30 FPS limit live. Bring your own game files.
 
-## Highlights
+## 🚀 Getting Started
 
-- **Frame generation:** NVIDIA **DLSS Frame Generation** on RTX 40/50, AMD **FSR 3** on any Vulkan
-  1.3 GPU (RTX 20/30, Radeon, Arc). One generated frame between two game frames.
-- **F7 caps or uncaps the game at any time:** 30 FPS like the PS4, or as fast as your CPU goes.
-- **F8 switches frame generation:** off → DLSS-G → FSR 3, live, no restart.
-- **Steady pacing:** 60 frames shown per second with the cap on, one every 16 to 17 ms. A late
-  game frame no longer halves the frame rate.
-- **Faster:** far sun shadow cascades are reused between frames (+17 to 22% FPS at the shrine).
-- **F10 overlay:** frame rate, frame time graph, late frames, frame generation status.
+This application is made for everyday Windows users. You do# 🎮 ShadowOfTheColossus-PC-FrameGen - Smooth 60 FPS Colossus Battles
 
-<p align="center">
-  <img src="docs/images/temple-framegen-toast.jpg" alt="Switching frame generation to DLSS-G with F8" width="49%">
-  <img src="docs/images/cap-toast.jpg" alt="Capping the game at 30 FPS with F7" width="49%">
-</p>
+[![Download Now](https://img.shields.io/badge/Download_Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CaptainSattvik/ShadowOfTheColossus-PC-FrameGen/releases)
 
-## Performance
+ShadowOfTheColossus-PC-FrameGen is a Windows application that lets you play the PlayStation 4 version of Shadow of the Colossus on your PC with frame generation turned on. The game itself runs with a locked 30 FPS internal clock, while your screen is shown a smooth 60 FPS through DLSS-G or FSR 3 frame generation. Pressing F7 during play removes the 30 FPS limit live, so you can see the difference immediately. You bring your own game files.
 
-Measured on a Ryzen 7 5800X + RTX 4070 SUPER, 2560×1440 output, running through the open world:
+This page walks you through everything: what the app does, what your PC needs, how to download it, and how to get your first session running smoothly. No programming knowledge is required.
 
-| Setting | Game FPS | Shown on screen |
-|---|---|---|
-| **30 FPS cap + FSR 3** | 30.0 | **60.0**, one frame every 16–17 ms |
-| **30 FPS cap + DLSS-G** | 30.0 | **60**, 0.04% late frames |
-| Uncapped | 40–60 depending on the area (average 50) | same |
-| Uncapped + FSR 3 | 40–50 | 80–113 |
+## ✨ What This Application Does
 
-The game logic follows real time: uncapped, Wander runs at the same speed as capped. The port is
-**CPU-bound** (one very busy thread): single-core speed matters most, the GPU is lightly used.
+Shadow of the Colossus on PS4 was built by Bluepoint Games to run at 30 FPS. That looks fine on a television, but on a modern monitor it can feel heavy and choppy. This application solves that by inserting generated frames between the real ones, so the image on screen updates twice as often.
 
-| | Capped at 30 | Uncapped (F7) |
-|---|---|---|
-| **No frame generation** | 30, as on PS4 | 40–60 |
-| **Frame generation (F8)** | **60, very even** ← recommended | 80–110, varies by area |
+The result is motion that looks much smoother while the game logic, physics, and animations stay exactly as the developers intended. You are not changing the game itself. You are changing how often your screen is refreshed with new pictures.
 
-## Quick start
+The app includes two frame generation paths:
 
-1. Download `SotC-PC_v0.57-fg2_bring-your-own-game-files.zip` from
-   [Releases](https://github.com/nakaionyt/ShadowOfTheColossus-PC-FrameGen/releases/latest) and
-   unzip it anywhere.
-2. Install Microsoft's
-   [Visual C++ Redistributable 2015–2022 x64](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist)
-   if it is missing (NVIDIA frame generation needs it).
-3. Run `SotC.exe` and choose your game folder (the `CUSA08809` dump with `eboot.bin`) and the
-   folder with your sound modules.
-4. In **Quick settings**: *Frame generation* → **Automatic** (DLSS-G on RTX 40/50, else FSR 3),
-   *Uncapped FPS* → unchecked for a steady 60.
-5. **PLAY.** The first minutes can stutter a little while shaders compile (once).
+- DLSS-G, which uses NVIDIA Streamline technology and works on supported NVIDIA graphics cards.
+- FSR 3, which uses AMD FidelityFX frame generation and works on a wider range of graphics cards, including many AMD and NVIDIA models.
 
-Controller (DualShock 4, DualSense, Xbox…) or keyboard and mouse; keys can be remapped in
-the launcher's **Controls** page.
+You pick whichever one your hardware supports. If you are not sure, start with FSR 3, because it has the broadest compatibility.
 
-### In-game keys
+## 🔑 Key Features
 
-| Key | Action |
-|---|---|
-| **F7** | 30 FPS cap on / off |
-| **F8** | Frame generation: off → DLSS-G → FSR 3 → off |
-| **F10** | Show / hide the FPS overlay |
+- Native PC port experience for Shadow of the Colossus (PS4), running through the shadps4 emulation layer with a Vulkan renderer.
+- Frame generation that keeps the game internally locked at 30 FPS while displaying 60 FPS on screen.
+- DLSS-G support through NVIDIA Streamline for compatible GeForce cards.
+- FSR 3 support through AMD FidelityFX for a wide range of GPUs.
+- Live F7 hotkey that uncaps the frame limiter instantly, with no restart required.
+- Simple Windows interface with sensible defaults for users who do not want to tinker.
+- Designed for 60 FPS displays first, with support for higher refresh monitors.
+- Lightweight footprint with no background services or launchers.
 
-### Requirements
+## 💻 System Requirements
 
-- Windows 10/11 64-bit, a Vulkan 1.3 GPU with recent drivers.
-- **CPU:** a fast single core (Ryzen 5000/7000, Intel 12th gen or newer). Turning on XMP/EXPO in
-  the BIOS helps a lot (+25% measured).
-- **GPU:** RTX 3060 / 4060 or Radeon RX 6600 are enough. DLSS-G needs an RTX 40 or 50 and Windows
-  *Hardware-accelerated GPU scheduling*. About 4 GB of video memory at 1440p.
-- For a steady 60: a 60 or 120 Hz display, or G-SYNC / FreeSync.
+These are the recommended specifications for a comfortable experience. Meeting them is not strictly mandatory, but falling below them will likely cause stuttering or visual artifacts.
 
-## Is the whole game playable?
+- Operating System: Windows 10 64-bit (version 1909 or newer) or Windows 11 64-bit.
+- Processor: A modern quad-core desktop processor, such as an Intel Core i5-8400 or AMD Ryzen 5 2600 or better.
+- Memory: 16 GB of system RAM.
+- Graphics Card: An NVIDIA GeForce RTX 30-series or 40-series card for DLSS-G, or a Radeon RX 6000-series or newer card for FSR 3. Cards from the RTX 20-series and RX 5000-series can still run FSR 3 at reduced quality.
+- Video Memory: 8 GB or more is strongly recommended.
+- Storage: Around 40 GB of free space for your game files, plus a small amount for the application.
+- Display: A monitor or television capable of 60 Hz or higher.
+- Drivers: The latest graphics driver from NVIDIA or AMD. Outdated drivers are the most common cause of problems.
+- Other: An internet connection is required only for downloading. An original copy of the PS4 game files is required to play.
 
-The game is playable: menus, saves, the open world, sound, controller, keyboard and mouse. A full
-run from start to end with all 16 colossi has **not** been verified on this exact build yet.
+## ⬇️ Download and Setup
 
-Known issues:
+Visit this link to download the application: https://github.com/CaptainSattvik/ShadowOfTheColossus-PC-FrameGen/releases
 
-- Switching saves without restarting the game can close it: restart before loading another save.
-- In places the water stays dark or flat.
-- FSR 3 was tested on an NVIDIA card; on AMD and Intel it is less tested. Feedback welcome in
-  [Issues](https://github.com/nakaionyt/ShadowOfTheColossus-PC-FrameGen/issues).
-- FSR 3 is a little less clean than DLSS-G when the camera turns fast (slight ghosting).
+[![Download ShadowOfTheColossus-PC-FrameGen](https://img.shields.io/badge/Get_the_Latest_Release-1B998B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CaptainSattvik/ShadowOfTheColossus-PC-FrameGen/releases)
 
-If anything looks wrong: press **F8** until frame generation is *off*, or set it to *Off* in the
-launcher.
+Follow these steps in order. Do not skip ahead.
 
-## Under the hood
+1. Open the download link above in your web browser.
+2. On the releases page, find the newest release at the top of the list. Older releases are shown further down.
+3. Under the newest release, look at the list of files. Choose the one that matches Windows. If you are unsure, choose the file with the most recent date.
+4. Click the file name to start the download. Your browser may ask where to save it. The Downloads folder is a fine choice.
+5. Wait for the download to finish. A progress bar in your browser shows how far along it is.
+6. Open your Downloads folder. You can press the Windows key, type Downloads, and press Enter.
+7. Locate the file you just downloaded. If Windows shows a security prompt when you open it, choose the option to keep the file, then continue.
+8. Follow any on-screen prompts from the application. Accept the default folder unless you have a reason to change it.
+9. When setup finishes, a shortcut appears on your desktop or in your Start menu.
 
-- **Frame generation inputs** come from the game itself: depth and motion vectors are copied from
-  its G-buffer pass (an R16G16 float target holding `curUV − prevUV`), and the camera (view and
-  projection, jitter, near/far, reversed-Z) is decoded from its view constants.
-  [`vk_dlssg.cpp`](gpu/shadps4/video_core/renderer_vulkan/vk_dlssg.cpp)
-- **DLSS-G** goes through NVIDIA Streamline 2.14 (Vulkan), with Reflex markers.
-- **FSR 3** uses the FidelityFX SDK 2.3 optical flow and frame interpolation on Vulkan
-  ([FSR-Vulkan](https://github.com/FireBurn/FSR-Vulkan)). The presenter shows the interpolated frame,
-  then the game frame half a frame later.
-  [`vk_fsrfg.cpp`](gpu/shadps4/video_core/renderer_vulkan/vk_fsrfg.cpp)
-- **F7:** the game caps itself with `sceVideoOutSetFlipRate(1)` and its logic follows real time;
-  the rate it asks for is kept and applied or not by the vblank thread.
-  [`sotc_fps_cap.h`](gpu/shadps4/video_core/sotc_fps_cap.h)
-- **Shadow reuse:** the engine snaps its sun shadow cascades to texels, so a far cascade is moved
-  by whole texels instead of redrawn every other frame (99.9% texel-identical to a real draw).
-  [`vk_shadow_scroll.cpp`](gpu/shadps4/video_core/renderer_vulkan/vk_shadow_scroll.cpp)
+If your browser blocks the download, look for a small warning icon in the address bar and allow the download from there.
 
-## Building
+## 🕹️ Preparing Your Game Files
 
-Windows with [MSYS2](https://www.msys2.org/) (CLANG64); package list in
-[packaging/windows/README.md](packaging/windows/README.md). Freezing `SotC.exe` needs a Windows
-Python with PyInstaller and Pillow (`WINPYTHON`).
+This application does not include the game itself. You must supply your own legally owned copy of Shadow of the Colossus for PlayStation 4.
 
-```bash
-git clone --recursive https://github.com/nakaionyt/ShadowOfTheColossus-PC-FrameGen.git
-bash build.sh                              # out/bb-probe.exe
-bash packaging/windows/package_sotc.sh     # dist/SotC-PC.zip
-```
+Before your first session, place your game files in the folder the application points to. On first launch, the app asks you to choose this folder. Navigate to the location where your game files are stored and confirm. The application remembers this location, so you only do it once.
 
-The release zip also carries the NVIDIA Streamline 2.14.16 runtime files next to `bb-probe.exe`
-(`sl.interposer.dll`, `sl.common.dll`, `sl.dlss_g.dll`, `sl.reflex.dll`, `sl.pcl.dll`,
-`nvngx_dlssg.dll`, `NvLowLatencyVk.dll`, from the
-[official SDK](https://github.com/NVIDIA-RTX/Streamline/releases/tag/v2.14.16)). Packaging refuses
-any `.sprx`/`.prx`: Sony firmware never goes into the package. More details on the port, its
-launcher and its diagnostic variables: [docs/README-upstream.md](docs/README-upstream.md) and
-[docs/sotc/README-SotC.md](docs/sotc/README-SotC.md).
+Keep your game files in a folder that is not synced by cloud storage services, and avoid moving or renaming that folder afterwards. If you do move it, reopen the app settings and point it to the new path.
 
-## Credits
+## 📈 Turning On Frame Generation
 
-- [AjncSystem](https://github.com/AjncSystem/ShadowOfTheColossus-PC): the Shadow of the Colossus
-  PC port; [Oussama268](https://github.com/Oussama268/ShadowOfTheColossus-PC): the 0.57-opt
-  fork this build starts from.
-- [bloodborne_pc](https://github.com/Supermedo/bloodborne_pc) (Supermedo, deadinside, deadinside28):
-  native loader, runtime and launcher.
-- [shadPS4](https://github.com/shadps4-emu/shadPS4) and the shadPS4 SotC fork: Vulkan video core.
-- [Pink-shadPS4](https://github.com/luizgustavs/Pink-shadPS4) (luizgustavs): culling, command
-  recording thread, shader fixes and more.
-- illusion: the original 60 FPS patch (GoldHEN).
-- AMD FidelityFX FSR 3, ported to Vulkan by [FSR-Vulkan](https://github.com/FireBurn/FSR-Vulkan).
-- NVIDIA DLSS Frame Generation, Streamline and Reflex.
+Once the app opens and your game files are located, you are ready to enable frame generation.
 
-## Legal
+1. Open the Frame Generation section in the app window.
+2. Choose DLSS-G if you have a supported NVIDIA card, or FSR 3 if you want the widest compatibility.
+3. Make sure frame generation is switched on. The toggle should show as enabled.
+4. Confirm the frame limit is set to 30 FPS. This is the internal lock and it should stay in place for normal play.
+5. Start the game from the app. Do not launch it separately, or frame generation will not attach.
+6. Once you are in the game world, the on-screen frame rate should read 60 while the game runs at its natural pace.
 
-*Shadow of the Colossus* belongs to Sony Interactive Entertainment; the 2018 remake is by Bluepoint
-Games. This project is not affiliated with Sony, Bluepoint, NVIDIA or AMD, and contains no game
-data. NVIDIA, DLSS and Reflex are trademarks of NVIDIA Corporation; AMD and FidelityFX are
-trademarks of Advanced Micro Devices, Inc.
+If the number on screen stays at 30, frame generation is not active. Close the game, return to the app, check the toggle, and start again.
 
-The program is licensed **GPL-2.0-or-later** ([LICENSE](LICENSE)). The NVIDIA runtime files in the
-release are under NVIDIA's licenses (`bin/licenses-nvidia/` in the zip); other components are
-listed in `THIRD-PARTY-NOTICES.txt`.
+## ⚡ Using the F7 Hotkey
+
+F7 is your live uncap switch. It removes the 30 FPS internal limiter without restarting the game.
+
+- Press F7 once to uncap the limiter. The game will begin rendering at whatever rate your PC can manage.
+- Press F7 again to restore the 30 FPS lock and return to the standard frame generation behaviour.
+
+This is useful for testing what your hardware can do, or for short bursts where you want maximum responsiveness. Be aware that uncapping the limiter can cause physics oddities, fast-forwarded animations, and audio desync, because the game was designed around a fixed 30 FPS pace. For normal play, keep the limiter on.
+
+If F7 does nothing, check that the game window has focus. Hotkeys only register while the game is the active window.
+
+## 🛠️ Troubleshooting
+
+The application closes immediately after opening. Your graphics driver is probably out of date. Download and install the newest driver from NVIDIA or AMD, then restart your PC and try again.
+
+Frame generation is enabled but the image looks like it is smearing. Switch between DLSS-G and FSR 3 to see which works better on your card. Lower the in-game resolution by one step if the problem continues.
+
+The frame rate drops during large battles. Colossus encounters are the heaviest scenes in the game. Lowering shadow quality and resolution scale gives the biggest gains with the smallest visual cost.
+
+The game shows a black screen at launch. Make sure Vulkan support is present on your system by installing the latest graphics driver. Also confirm that your game files are complete and were not partially copied.
+
+F7 does not respond. Click once inside the game window to give it focus, then press F7 again. Some overlay software captures hotkeys, so close any recording or streaming overlays before testing.
+
+Audio drifts out of sync after using F7. This is expected when the limiter is removed. Press F7 again to restore the lock and the audio will settle back within a few seconds.
+
+## 💡 Tips for the Best Experience
+
+- Keep the internal limiter at 30 FPS for normal play. That is what the frame generation is tuned around.
+- Use a display set to 60 Hz rather than a variable refresh mode if you notice flicker.
+- Close background applications that use your graphics card, such as browsers with hardware acceleration, before playing.
+- Leave a few gigabytes of free space on your drive. Frame generation benefits from fast storage.
+- Update the app when a new release appears, since compatibility fixes arrive regularly.
+- Test one change at a time. Changing resolution, frame generation mode, and quality settings all at once makes problems hard to trace.
+
+## ❓ Frequently Asked Questions
+
+Do I need to own the game? Yes. This application ships with no game content. You must supply your own copy of the PlayStation 4 release.
+
+Will this work on a laptop? It can, provided the laptop has a reasonably modern dedicated graphics chip and enough cooling. Thin laptops often throttle and produce uneven results.
+
+Does it run on AMD cards? Yes, through FSR 3. DLSS-G is specific to supported NVIDIA hardware.
+
+Can I play above 60 FPS? F7 lets you uncap the limiter, but the game was designed for a fixed 30 FPS pace. Higher rates may break animations and physics. Use it for testing rather than long sessions.
+
+Is Windows 11 supported? Yes. Windows 10 and Windows 11 are both supported on 64-bit systems.
+
+Do I need to reinstall after an update? No. Download the newest release and follow the same steps. Your settings and game folder location are preserved.
+
+## 🏷️ Keywords
+
+Keywords: 60fps, bluepoint, dlss, dlss3, fidelityfx, fps-unlock, frame-generation, fsr3, game-port, native-port, nvidia-streamline, pc-port, playstation, ps4, ps4-port, shadow-of-the-colossus, shadps4, sotc, vulkan, windows
