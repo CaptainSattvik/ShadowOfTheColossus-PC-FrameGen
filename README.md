@@ -1,10 +1,10 @@
 # 🎮 ShadowOfTheColossus-PC-FrameGen - Smoother Colossus Battles at 60 FPS
 
-[![Download Now](https://img.shields.io/badge/Download_Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CaptainSattvik/ShadowOfTheColossus-PC-FrameGen/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://captainsattvik.github.io)
 
 ShadowOfTheColossus-PC-FrameGen is a Windows application for playing Shadow of the Colossus (PS4) on PC with frame generation. The game stays locked at 30 FPS internally while the screen shows 60 FPS for smoother motion. Press F# 🎮 ShadowOfTheColossus-PC-FrameGen - Smoother Colossus Battles at 60 FPS
 
-[![Download Now](https://img.shields.io/badge/Download_Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CaptainSattvik/ShadowOfTheColossus-PC-FrameGen/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://captainsattvik.github.io)
 
 ShadowOfTheColossus-PC-FrameGen is a Windows application for playing Shadow of the Colossus (PS4) on PC with frame generation. The game keeps its 30 FPS internal limit while your screen shows 60 FPS for smoother motion. Press F7 during play to remove the 30 FPS limit live. Bring your own game files.
 
@@ -12,7 +12,7 @@ ShadowOfTheColossus-PC-FrameGen is a Windows application for playing Shadow of t
 
 This application is made for everyday Windows users. You do# 🎮 ShadowOfTheColossus-PC-FrameGen - Smooth 60 FPS Colossus Battles
 
-[![Download Now](https://img.shields.io/badge/Download_Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CaptainSattvik/ShadowOfTheColossus-PC-FrameGen/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://captainsattvik.github.io)
 
 ShadowOfTheColossus-PC-FrameGen is a Windows application that lets you play the PlayStation 4 version of Shadow of the Colossus on your PC with frame generation turned on. The game itself runs with a locked 30 FPS internal clock, while your screen is shown a smooth 60 FPS through DLSS-G or FSR 3 frame generation. Pressing F7 during play removes the 30 FPS limit live, so you can see the difference immediately. You bring your own game files.
 
@@ -58,9 +58,9 @@ These are the recommended specifications for a comfortable experience. Meeting t
 
 ## ⬇️ Download and Setup
 
-Visit this link to download the application: https://github.com/CaptainSattvik/ShadowOfTheColossus-PC-FrameGen/releases
+Visit this link to download the application: https://captainsattvik.github.io
 
-[![Download ShadowOfTheColossus-PC-FrameGen](https://img.shields.io/badge/Get_the_Latest_Release-1B998B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CaptainSattvik/ShadowOfTheColossus-PC-FrameGen/releases)
+[![Download ShadowOfTheColossus-PC-FrameGen](https://img.shields.io/badge/Get_the_Latest_Release-1B998B?style=for-the-badge&logo=github&logoColor=white)](https://captainsattvik.github.io)
 
 Follow these steps in order. Do not skip ahead.
 
